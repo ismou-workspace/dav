@@ -1,0 +1,35 @@
+packages:
+  - api
+
+catalog:
+  "@ismou-workspace/app-server": ^1.0.0
+  "@ismou-workspace/calendar-contracts": ^1.0.0
+  "@ismou-workspace/contacts-contracts": ^1.0.0
+  "@ismou-workspace/contracts": ^1.0.0
+  "@ismou-workspace/drive-contracts": ^1.0.0
+  "@ismou-workspace/mail-contracts": ^1.0.0
+  "@ismou-workspace/server-kit": ^1.0.0
+  "@ismou-workspace/tsconfig": ^1.0.0
+  "@biomejs/biome": 2.6.9
+  "@date-fns/tz": 1.5.0
+  "@types/node": 26.6.11
+  better-sqlite3: 13.2.0
+  drizzle-kit: 0.31.11
+  drizzle-orm: 0.45.4
+  hono: 4.13.23
+  ical.js: 2.2.1
+  rrule: 2.8.1
+  pino-pretty: 13.2.0
+  tsdav: 2.5.3
+  tsx: 4.23.15
+  typescript: 7.0.2
+  vitest: 5.1.2
+  zod: 4.6.7
+
+allowBuilds:
+  better-sqlite3: true
+  esbuild: true
+
+minimumReleaseAgeExclude:
+  # The platform's own packages: used as soon as they are released.
+  - "@ismou-workspace/*"
