@@ -5,10 +5,10 @@
   "version": "1.0.2",
   "icon": "icon.svg",
   "format": 1,
-  "platform": "1.0.1",
+  "platform": "1.2.0",
   "runtime": 1,
   "bundle": {
-    "url": "https://github.com/ismou-workspace/dav/releases/download/v1.0.1/ismou-dav-1.0.1.tar.gz",
-    "sha256": "01737428a76a4c0b6f2691b13b2b90c9a3dc544c51c20026af7b8ba26adead03"
+    "url": "https://github.com/ismou-workspace/dav/releases/download/v1.0.2/ismou-dav-1.0.2.tar.gz",
+    "sha256": "d31cc115559fd91e993711c4220401a12fee9078493923ca92c15bb8536d7880"
   }
 }
