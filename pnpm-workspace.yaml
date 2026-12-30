@@ -9,7 +9,7 @@ catalog:
   "@ismou-workspace/drive-contracts": ^1.1.0
   "@ismou-workspace/mail-contracts": ^1.0.2
   "@ismou-workspace/server-kit": ^1.2.0
-  "@ismou-workspace/tsconfig": ^1.2.0
+  "@ismou-workspace/tsconfig": ^1.2.1
   "@biomejs/biome": 2.6.9
   "@date-fns/tz": 1.5.0
   "@types/node": 26.6.11

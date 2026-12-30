@@ -34,8 +34,8 @@ catalogs:
       specifier: ^1.2.0
       version: 1.2.0
     '@ismou-workspace/tsconfig':
-      specifier: ^1.2.0
-      version: 1.2.0
+      specifier: ^1.2.1
+      version: 1.2.1
     '@types/node':
       specifier: 26.6.11
       version: 26.6.11
@@ -140,7 +140,7 @@ importers:
     devDependencies:
       '@ismou-workspace/tsconfig':
         specifier: 'catalog:'
-        version: 1.2.0
+        version: 1.2.1
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.11
@@ -892,8 +892,8 @@ packages:
     resolution: {integrity: sha512-RzD/9jKSzviSWvgj6hUNp7HJr7jjF7GPgozl7fuktJb5BwHIEh09HpE7d1zokwJ9VOvJg0bnCoDzyBP8HVck1g==}
     hasBin: true
 
-  '@ismou-workspace/tsconfig@1.2.0':
-    resolution: {integrity: sha512-cIrgY0eU/QySI1aGiTtuqrW4Ob4IaAt5wmzH9bnVFPptpFcmT1esxuo0W10eI81UHm+czrtJnQfpxsfdLzD3Pw==}
+  '@ismou-workspace/tsconfig@1.2.1':
+    resolution: {integrity: sha512-Tigqvt7dswxPc3EardCr4mo+CIX5ZvXs44bhAqIM3r9uFpEHRwT9sKHZiz6qzpbaRj081CY85CMQIpFQQ5uhdw==}
 
   '@jridgewell/resolve-uri@3.1.3':
     resolution: {integrity: sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g==}
@@ -2331,7 +2331,7 @@ snapshots:
       - sql.js
       - sqlite3
 
-  '@ismou-workspace/tsconfig@1.2.0': {}
+  '@ismou-workspace/tsconfig@1.2.1': {}
 
   '@jridgewell/resolve-uri@3.1.3': {}
 
